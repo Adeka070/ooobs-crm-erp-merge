@@ -2,7 +2,7 @@
 // Token is read from env OOOBS_TOKEN (fallback to the public test token).
 const BASE = 'https://test.ooobs.ru/api/v3';
 const TOKEN = process.env.OOOBS_TOKEN || 'ooobs-task-2026';
-const MIN_AMOUNT = Number(process.env.MIN_AMOUNT || 0); // "мелочёвка" threshold, if required
+const MIN_AMOUNT = Number(process.env.MIN_AMOUNT || 200); // "мелочёвка" threshold, if required
 
 async function fetchAll(src) {
   const items = [];
